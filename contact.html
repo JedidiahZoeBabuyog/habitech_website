@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | HabiTech Solutions Inc.</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">HabiTech</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#clients">Clients</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="careers.html">Careers</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="awards.html">Awards</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="events.html">Events</a>
+            </li>
+            <li class="nav-item">
+             </li>
+            <li class="nav-item">
+              <button id="theme-toggle" class="btn btn-outline-dark ms-lg-3">
+                🌙
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="py-4" style="background-color: var(--light-bg); min-height: 90vh;">
+      <div class="container py-3">
+        <div class="text-center mb-4" data-aos="fade-up">
+          <h2 class="section-title">Let's Start a Conversation</h2>
+          <p class="text-muted mx-auto" style="max-width: 800px">
+            We value collaboration and clear communication. Reach out to us for
+            inquiries, project proposals, or partnership opportunities. Our team
+            will respond as soon as possible.
+          </p>
+        </div>
+
+        <div class="row g-5">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="p-4 service-box rounded-3 shadow-sm h-100">
+              <h4 class="mb-4" style="color: var(--primary);">
+                <i class="fas fa-envelope-open-text me-2"></i> Send Us a Message
+              </h4>
+              <div id="form-message" class="mb-3" style="display: none"></div>
+              
+              <form id="contactForm">
+                <div class="mb-3">
+                  <label for="name" class="form-label">Full Name</label>
+                  <input type="text" class="form-control" id="name" name="from_name" required />
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label">Email Address</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    name="reply_to"
+                    required
+                  />
+                </div>
+                <div class="mb-4">
+                  <label for="message" class="form-label">Your Message</label>
+                  <textarea
+                    class="form-control"
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">
+                  <i class="fas fa-paper-plane me-2"></i> Submit
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="p-4 service-box rounded-3 shadow-sm h-100">
+              <div class="ratio ratio-16x9 rounded-3 overflow-hidden mb-3">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d123561.94225027871!2d120.98592068971953!3d14.57321607567303!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c90264a0ed01%3A0x2b066ed57836c336!2sMakati%2C%20Metro%20Manila!5e0!3m2!1sen!2sph!4v1730784992983!5m2!1sen!2sph"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+              <h4 class="mb-3" style="color: var(--primary);">
+                <i class="fas fa-building me-2"></i> Our Office
+              </h4>
+              <p>
+                <i class="fas fa-map-marker-alt me-2 text-primary"></i> 46
+                HabiTech St., Makati City, Philippines
+              </p>
+              <p>
+                <i class="fas fa-envelope me-2 text-primary"></i>
+                habitech1119@gmail.com
+              </p>
+              <p>
+                <i class="fas fa-phone-alt me-2 text-primary"></i> (09) 6908 75833
+              </p>
+              <hr />
+              <p class="text-muted small mb-0">
+                <i class="fas fa-clock me-2 text-primary"></i> Monday to Friday,
+                8:00 AM - 6:00 PM
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3">
+            <h5>Company</h5>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="careers.html">Careers</a>
+            <a href="awards.html">Awards</a>
+          </div>
+          <div class="col-md-3">
+            <h5>Services</h5>
+            <a href="services.html">Company Portfolio</a>
+          </div>
+          <div class="col-md-3">
+            <h5>Support</h5>
+            <a href="#" data-bs-toggle="modal" data-bs-target="#privacyModal"
+              >Privacy Statement</a
+            >
+            <a href="#" data-bs-toggle="modal" data-bs-target="#termsModal"
+              >Terms of Use</a
+            >
+            <a href="#">Sitemap</a>
+            <a href="#">Customer Service</a>
+          </div>
+          <div class="col-md-3">
+            <h5>Contact</h5>
+            <p>46 HabiTech St., Makati City, Philippines</p>
+            <p>Email: habitech1119@gmail.com</p>
+            <p>Phone: (09) 6908 75833</p>
+          </div>
+        </div>
+        <div class="footer-bottom mt-3">
+          © 2025 HabiTech Solutions Inc. | Weaving Dreams into Reality
+        </div>
+      </div>
+    </footer>
+
+    <button class="chat-btn" id="chat-toggle" aria-label="Open Chat">
+      <i class="bi bi-chat-dots-fill"></i>
+    </button>
+
+    <div class="chat-widget" id="chat-widget" aria-hidden="true">
+      <div class="chat-header">
+        <div class="d-flex align-items-center gap-2">
+          <i
+            class="bi bi-robot text-white bg-primary p-2 rounded-circle shadow-sm fs-4"
+          ></i>
+
+          <span class="fw-semibold">HabiTech Assistant</span>
+        </div>
+        <button
+          class="btn-close btn-sm"
+          id="close-chat"
+          aria-label="Close Chat"
+        ></button>
+      </div>
+
+      <div class="chat-body" id="chat-body"></div>
+
+      <div class="chat-footer">
+        <input type="text" id="chat-input" placeholder="Type your message..." />
+        <button id="send-btn" aria-label="Send">
+          <i class="bi bi-send-fill"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="modal fade" id="privacyModal" tabindex="-1" aria-labelledby="privacyModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable modal-xl">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="privacyModalLabel">HabiTech Privacy Statement</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>Privacy Policy Content...</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable modal-xl">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="termsModalLabel">HabiTech Terms of Use</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>Terms of Use Content...</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      AOS.init({ duration: 1000, once: true });
+
+      // --- Dark Mode Toggle ---
+      const toggleBtn = document.getElementById("theme-toggle");
+      const body = document.body;
+      const currentTheme = localStorage.getItem("theme");
+
+      if (currentTheme === "dark") {
+        body.classList.add("dark-mode");
+        toggleBtn.textContent = "🌞";
+        toggleBtn.classList.replace("btn-outline-dark", "btn-outline-light");
+      }
+
+      toggleBtn.addEventListener("click", () => {
+        body.classList.toggle("dark-mode");
+        const isDark = body.classList.contains("dark-mode");
+        toggleBtn.textContent = isDark ? "☀️" : "🌑";
+        toggleBtn.classList.toggle("btn-outline-dark", !isDark);
+        toggleBtn.classList.toggle("btn-outline-light", isDark);
+        localStorage.setItem("theme", isDark ? "dark" : "light");
+      });
+
+      // ---------------------------------------------
+      // 📧 EmailJS Configuration & Form Script
+      // ---------------------------------------------
+      
+      // 1. Initialize EmailJS
+      (function() {
+          // ⚠️ REPLACE 'YOUR_PUBLIC_KEY' WITH YOUR ACTUAL PUBLIC KEY FROM EMAILJS
+          emailjs.init("uy-66McpPgMzkD5W8"); 
+      })();
+
+      // 2. Handle Form Submission
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (event) {
+          event.preventDefault();
+          
+          const form = event.target;
+          const formMessage = document.getElementById("form-message");
+          const submitBtn = form.querySelector('button[type="submit"]');
+          const originalBtnText = submitBtn.innerHTML;
+
+          // Validation
+          if (!form.checkValidity()) {
+            form.classList.add("was-validated");
+            return;
+          }
+
+          // Show loading state
+          submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i> Sending...';
+          submitBtn.disabled = true;
+          formMessage.style.display = "none";
+
+          // ⚠️ REPLACE WITH YOUR SERVICE ID and TEMPLATE ID
+          const serviceID = "service_ksdp20u"; 
+          const templateID = "template_wcf6wsu";
+
+          emailjs.sendForm(serviceID, templateID, this)
+            .then(() => {
+              // Success
+              formMessage.classList.remove("alert-danger");
+              formMessage.classList.add("alert", "alert-success");
+              formMessage.innerHTML = "<strong>Success!</strong> Your message has been sent. We’ll get back to you shortly.";
+              formMessage.style.display = "block";
+              
+              form.reset();
+              form.classList.remove("was-validated");
+              submitBtn.innerHTML = originalBtnText;
+              submitBtn.disabled = false;
+
+              setTimeout(() => { formMessage.style.display = "none"; }, 7000);
+            }, (err) => {
+              // Error
+              console.error('EmailJS Error:', err);
+              formMessage.classList.remove("alert-success");
+              formMessage.classList.add("alert", "alert-danger");
+              formMessage.innerHTML = "<strong>Error!</strong> Failed to send message. Please try again later.";
+              formMessage.style.display = "block";
+              
+              submitBtn.innerHTML = originalBtnText;
+              submitBtn.disabled = false;
+            });
+        });
+
+      // ---------------------------------------------
+      // 💬 HabiTech Chatbot (Original Code Preserved)
+      // ---------------------------------------------
+      document.addEventListener("DOMContentLoaded", () => {
+        const chatBtn = document.getElementById("chat-toggle");
+        const chatWidget = document.getElementById("chat-widget");
+        const closeChat = document.getElementById("close-chat");
+        const chatBody = document.getElementById("chat-body");
+        const chatInput = document.getElementById("chat-input");
+        const sendBtn = document.getElementById("send-btn");
+
+        if (!chatBtn || !chatWidget || !closeChat || !chatBody || !chatInput || !sendBtn) {
+          console.error("❌ Chat elements missing");
+          return;
+        }
+
+        setTimeout(() => chatBtn.classList.add("pulse"), 4000);
+
+        chatBtn.addEventListener("click", () => {
+          chatWidget.classList.add("active");
+          document.body.classList.add("chat-open");
+          chatBtn.style.display = "none";
+          chatInput.focus();
+        });
+
+        closeChat.addEventListener("click", () => {
+          chatWidget.classList.remove("active");
+          document.body.classList.remove("chat-open");
+          chatBtn.style.display = "flex";
+        });
+
+        const addMessage = (text, sender = "bot") => {
+          const message = document.createElement("div");
+          message.className = `chat-message ${sender} fade-in`;
+          message.innerHTML = text;
+          chatBody.appendChild(message);
+          chatBody.scrollTop = chatBody.scrollHeight;
+          return message;
+        };
+
+        const showTyping = () => {
+          const typing = document.createElement("div");
+          typing.className = "chat-message bot typing";
+          typing.textContent = "• • •";
+          typing.id = "typing-indicator";
+          chatBody.appendChild(typing);
+          chatBody.scrollTop = chatBody.scrollHeight;
+        };
+
+        const hideTyping = () => {
+          const typing = document.getElementById("typing-indicator");
+          if (typing) typing.remove();
+        };
+
+        const sendUserMessage = (text) => {
+          const messageText = text.trim();
+          if (messageText === "") return;
+          addMessage(messageText, "user");
+          chatInput.value = "";
+          showTyping();
+          setTimeout(() => sendBotResponse(messageText), 1200);
+        };
+
+        const sendBotResponse = (userMessage) => {
+          hideTyping();
+          let botText = "Thanks for reaching out! How else can I help you today?";
+          const msg = userMessage.toLowerCase();
+
+          if (msg.includes("service")) {
+            botText = "We offer System Integration, Cloud Solutions, and IT Security. Which service are you most interested in?";
+          } else if (msg.includes("price") || msg.includes("pricing")) {
+            botText = "Pricing depends on project scope. Would you like to <strong>request a quote</strong>?";
+          } else if (msg.includes("support")) {
+            botText = "Our support team is available 24/7! You can also use the contact form on this page.";
+          } else if (msg.includes("contact") || msg.includes("email") || msg.includes("phone")) {
+            botText = "You can reach us using the form on this page, or email us at <a href='mailto:habitech1119@gmail.com'>habitech1119@gmail.com</a>.";
+          } else if (msg.includes("hi") || msg.includes("hello")) {
+            botText = "Hello there! 👋 How can I assist you today?";
+          }
+
+          addMessage(botText, "bot");
+          addQuickReplies(["Our Services", "Ask about Pricing", "Customer Support"]);
+        };
+
+        const addQuickReplies = (options) => {
+          const container = document.createElement("div");
+          container.className = "quick-reply-container fade-in";
+          options.forEach((text) => {
+            const btn = document.createElement("button");
+            btn.className = "quick-reply";
+            btn.textContent = text;
+            btn.addEventListener("click", () => {
+              container.remove();
+              sendUserMessage(text);
+            });
+            container.appendChild(btn);
+          });
+          chatBody.appendChild(container);
+          chatBody.scrollTop = chatBody.scrollHeight;
+        };
+
+        setTimeout(() => {
+          addMessage("👋 Hi there! Welcome to <strong>HabiTech</strong>. How can I help you today?", "bot");
+          addQuickReplies(["Our Services", "Ask about Pricing", "Customer Support"]);
+        }, 500);
+
+        sendBtn.addEventListener("click", () => sendUserMessage(chatInput.value));
+        chatInput.addEventListener("keypress", (e) => {
+          if (e.key === "Enter") sendUserMessage(chatInput.value);
+        });
+      });
+    </script>
+  </body>
+</html>

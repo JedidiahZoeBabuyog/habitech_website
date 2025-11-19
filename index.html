@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HabiTech Solutions Inc.</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">HabiTech</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Clients</a></li>
+            <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+            <li class="nav-item"><a class="nav-link" href="awards.html">Awards</a></li>
+            <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+            <li class="nav-item">
+             <!-- <a class="nav-link" href="contact.html">Contact</a> -->
+            </li>
+            <li class="nav-item">
+              <button id="theme-toggle" class="btn btn-outline-dark ms-lg-3">
+                🌙
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6" data-aos="fade-right">
+            <h1>Weaving Dreams Into Reality</h1>
+            <p>
+              HabiTech Solutions Inc. is an IT solutions company that designs
+              and integrates seamless digital systems. Inspired by the Filipino
+              art of weaving, we combine innovation and reliability to help
+              organizations grow and adapt in a connected world.
+            </p>
+            <a href="contact.html" class="btn btn-primary">Contact us</a>
+          </div>
+          <div class="col-lg-6 text-center" data-aos="fade-left">
+            <img
+              src="assets/HabitechFrontBuilding2.png"
+              alt="Technology teamwork"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Our Expertise</h2>
+        <div class="row g-4">
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-box text-center">
+              <i class="bi bi-laptop service-icon"></i>
+              <h5>System Integration</h5>
+              <p>
+                We design efficient and seamless systems tailored to meet the
+                needs of your business operations.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-box text-center">
+              <i class="bi bi-cloud service-icon"></i>
+              <h5>Cloud Solutions</h5>
+              <p>
+                Enhance your company’s scalability and security with our
+                reliable cloud-based infrastructure.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-box text-center">
+              <i class="bi bi-shield-lock service-icon"></i>
+              <h5>IT Security</h5>
+              <p>
+                Protect your business with advanced cybersecurity solutions
+                designed to safeguard your data and systems.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="bg-light py-5">
+      <div class="container">
+        <h2 class="section-title text-center mb-4" data-aos="fade-up">
+          What Our Clients Say
+        </h2>
+        <p class="text-center text-muted mb-5" data-aos="fade-up">
+          Hear directly from our valued partners about their experience working
+          with us.
+        </p>
+
+        <div
+          id="testimonialCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+          data-bs-interval="6000"
+        >
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="0"
+              class="active"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+          </div>
+
+          <div class="carousel-inner" style="max-width: 850px; margin: 0 auto">
+            <div class="carousel-item active">
+              <div
+                class="testimonial-card p-4 p-md-5 mx-3 bg-white rounded shadow-sm"
+                data-aos="fade-up"
+              >
+                <div class="testimonial-content mb-3">
+                  <img
+                    src="https://randomuser.me/api/portraits/women/45.jpg"
+                    alt="Jane D."
+                    class="testimonial-img mb-3"
+                  />
+                  <blockquote class="blockquote">
+                    <p class="mb-3">
+                      “HabiTech has revolutionized our internal systems. They
+                      made our workflows faster and more reliable.”
+                    </p>
+                  </blockquote>
+                  <div class="stars mb-2">⭐⭐⭐⭐⭐</div>
+                  <footer class="blockquote-footer">
+                    Jane D., Operations Manager, <cite>Delta Systems</cite>
+                  </footer>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div
+                class="testimonial-card p-4 p-md-5 mx-3 bg-white rounded shadow-sm"
+                data-aos="fade-up"
+              >
+                <div class="testimonial-content mb-3">
+                  <img
+                    src="https://randomuser.me/api/portraits/men/52.jpg"
+                    alt="Mark S."
+                    class="testimonial-img mb-3"
+                  />
+                  <blockquote class="blockquote">
+                    <p class="mb-3">
+                      “Professional and dependable. Their digital integration
+                      helped us scale effortlessly.”
+                    </p>
+                  </blockquote>
+                  <div class="stars mb-2">⭐⭐⭐⭐☆</div>
+                  <footer class="blockquote-footer">
+                    Mark S., CEO, <cite>BrightWave Corp.</cite>
+                  </footer>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div
+                class="testimonial-card p-4 p-md-5 mx-3 bg-white rounded shadow-sm"
+                data-aos="fade-up"
+              >
+                <div class="testimonial-content mb-3">
+                  <img
+                    src="https://randomuser.me/api/portraits/women/68.jpg"
+                    alt="Emily R."
+                    class="testimonial-img mb-3"
+                  />
+                  <blockquote class="blockquote">
+                    <p class="mb-3">
+                      “The best IT solutions partner we've ever had. Their
+                      security audit was thorough and insightful.”
+                    </p>
+                  </blockquote>
+                  <div class="stars mb-2">⭐⭐⭐⭐⭐</div>
+                  <footer class="blockquote-footer">
+                    Emily R., CTO, <cite>Nexus Group</cite>
+                  </footer>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="clients" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="section-title text-center mb-3" data-aos="fade-up">
+          Our Clients
+        </h2>
+        <p class="text-center mb-5" data-aos="fade-up">
+          We are proud to have partnered with top companies that trust our
+          expertise to power their digital transformation.
+        </p>
+
+        <div class="row g-4 justify-content-center">
+          <div
+            class="col-lg-3 col-md-4 col-6"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="client-card p-4 bg-white rounded shadow-sm h-100">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Airbnb_Logo_Bélo.svg"
+                alt="Airbnb Logo"
+                class="img-fluid client-logo mb-3"
+                onerror="this.src='https://placehold.co/200x80/EEE/333?text=Airbnb'"
+              />
+              <h6>Airbnb</h6>
+              <p class="small text-muted">
+                Partnered with us to enhance secure payment integrations and
+                backend performance.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="col-lg-3 col-md-4 col-6"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="client-card p-4 bg-white rounded shadow-sm h-100">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"
+                alt="Netflix Logo"
+                class="img-fluid client-logo mb-3"
+                onerror="this.src='https://placehold.co/200x80/EEE/333?text=Netflix'"
+              />
+              <h6>Netflix</h6>
+              <p class="small text-muted">
+                Supported their analytics platform with advanced data pipeline
+                architecture.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="col-lg-3 col-md-4 col-6"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div class="client-card p-4 bg-white rounded shadow-sm h-100">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
+                alt="Microsoft Logo"
+                class="img-fluid client-logo mb-3"
+                onerror="this.src='https://placehold.co/200x80/EEE/333?text=Microsoft'"
+              />
+              <h6>Microsoft</h6>
+              <p class="small text-muted">
+                Provided cloud and AI consulting for enterprise modernization
+                projects.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="col-lg-3 col-md-4 col-6"
+            data-aos="fade-up"
+            data-aos-delay="400"
+          >
+            <div class="client-card p-4 bg-white rounded shadow-sm h-100">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg"
+                alt="Google Logo"
+                class="img-fluid client-logo mb-3"
+                onerror="this.src='https://placehold.co/200x80/EEE/333?text=Google'"
+              />
+              <h6>Google</h6>
+              <p class="small text-muted">
+                Collaborated on sustainable cloud infrastructure and AI-driven
+                solutions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="partners" class="bg-light py-5">
+      <div class="container">
+        <h2 class="section-title text-center mb-4" data-aos="fade-up">
+          Our Technology Partners
+        </h2>
+        <p class="text-center mb-5" data-aos="fade-up">
+          We collaborate with world-class technology leaders to deliver secure,
+          scalable, and innovative digital solutions.
+        </p>
+
+        <div class="logo-scroller-wrap mb-4" data-aos="fade-up">
+          <div class="logo-scroller">
+            <ul class="logo-list">
+              <li>
+                <img
+                  src="https://miro.medium.com/v2/resize:fit:1200/1*-aomGOx6e_r9W3axyo6z7Q.png"
+                  alt="Sui Logo"
+                />
+              </li>
+              <li>
+                <img
+                  src="https://logos-world.net/wp-content/uploads/2021/08/Amazon-Web-Services-AWS-Logo.png"
+                  alt="AWS Logo"
+                />
+              </li>
+              <li>
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg"
+                  alt="Microsoft Logo"
+                />
+              </li>
+              <li>
+                <img
+                  src="https://companieslogo.com/img/orig/FTNT_BIG-27c76f8c.png?t=1657094696"
+                  alt="Fortinet Logo"
+                />
+              </li>
+              <li>
+                <img
+                  src="https://tse4.mm.bing.net/th/id/OIP.GA7Fd0ylqXQz4LY7dhr75wHaBK?rs=1&pid=ImgDetMain&o=7&rm=3"
+                  alt="Google Cloud Logo"
+                />
+              </li>
+              <li>
+                <img
+                  src="https://crypto-fundraising.info/wp-content/uploads/funds/2022/09/Mysten_Labs@3x.png"
+                  alt="Mysten Labs Logo"
+                />
+              </li>
+            </ul>
+
+            <ul class="logo-list" aria-hidden="true">
+              <li>
+                <img
+                  src="https://miro.medium.com/v2/resize:fit:1200/1*-aomGOx6e_r9W3axyo6z7Q.png"
+                  alt="Sui Logo"
+                />
+              </li>
+              <li>
+                <img
+                  src="https://logos-world.net/wp-content/uploads/2021/08/Amazon-Web-Services-AWS-Logo.png"
+                  alt="AWS Logo"
+                />
+              </li>
+              <li>
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg"
+                  alt="Microsoft Logo"
+                />
+              </li>
+              <li>
+                <img
+                  src="https://companieslogo.com/img/orig/FTNT_BIG-27c76f8c.png?t=1657094696"
+                  alt="Fortinet Logo"
+                />
+              </li>
+              <li>
+                <img
+                  src="https://tse4.mm.bing.net/th/id/OIP.GA7Fd0ylqXQz4LY7dhr75wHaBK?rs=1&pid=ImgDetMain&o=7&rm=3"
+                  alt="Google Cloud Logo"
+                />
+              </li>
+              <li>
+                <img
+                  src="https://crypto-fundraising.info/wp-content/uploads/funds/2022/09/Mysten_Labs@3x.png"
+                  alt="Mysten Labs Logo"
+                />
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="row text-center g-4">
+          <div class="col-md-4 col-lg-2" data-aos="fade-up">
+            <h6 class="fw-bold">Sui</h6>
+            <p class="small text-muted">
+              A next-generation blockchain platform focused on secure,
+              high-speed smart contracts and digital assets.
+            </p>
+          </div>
+          <div class="col-md-4 col-lg-2" data-aos="fade-up">
+            <h6 class="fw-bold">Amazon Web Services (AWS)</h6>
+            <p class="small text-muted">
+              The world’s leading cloud infrastructure provider for computing,
+              storage, and AI-driven services.
+            </p>
+          </div>
+          <div class="col-md-4 col-lg-2" data-aos="fade-up">
+            <h6 class="fw-bold">Microsoft</h6>
+            <p class="small text-muted">
+              A global technology leader powering enterprise software, cloud
+              computing, and productivity solutions.
+            </p>
+          </div>
+          <div class="col-md-4 col-lg-2" data-aos="fade-up">
+            <h6 class="fw-bold">Fortinet</h6>
+            <p class="small text-muted">
+              A cybersecurity innovator offering enterprise-grade firewalls,
+              VPNs, and threat protection systems.
+            </p>
+          </div>
+          <div class="col-md-4 col-lg-2" data-aos="fade-up">
+            <h6 class="fw-bold">Google Cloud</h6>
+            <p class="small text-muted">
+              A cloud platform providing scalable hosting, AI tools, and
+              advanced analytics for digital transformation.
+            </p>
+          </div>
+          <div class="col-md-4 col-lg-2" data-aos="fade-up">
+            <h6 class="fw-bold">Mysten Labs</h6>
+            <p class="small text-muted">
+              The core team behind Sui, building infrastructure and tools for
+              next-generation decentralized applications.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3">
+            <h5>Company</h5>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="careers.html">Careers</a>
+            <a href="awards.html">Awards</a>
+          </div>
+          <div class="col-md-3">
+            <h5>Services</h5>
+            <a href="services.html">Company Portfolio</a>
+          </div>
+          <div class="col-md-3">
+            <h5>Support</h5>
+            <a href="#" data-bs-toggle="modal" data-bs-target="#privacyModal"
+              >Privacy Statement</a
+            >
+            <a href="#" data-bs-toggle="modal" data-bs-target="#termsModal"
+              >Terms of Use</a
+            >
+            <a href="#">Sitemap</a>
+            <a href="#">Customer Service</a>
+          </div>
+          <div class="col-md-3">
+            <h5>Contact</h5>
+            <p>123 HabiTech St., Makati City, Philippines</p>
+            <p>Email: habitech1119@gmail.com</p>
+            <p>Phone: (09) 6908 75833</p>
+          </div>
+        </div>
+        <div class="footer-bottom mt-3">
+          © 2025 HabiTech Solutions Inc. | Weaving Dreams into Reality
+        </div>
+      </div>
+    </footer>
+
+    <button class="chat-btn" id="chat-toggle" aria-label="Open Chat">
+      <i class="bi bi-chat-dots-fill"></i>
+    </button>
+
+    <div class="chat-widget" id="chat-widget" aria-hidden="true">
+      <div class="chat-header">
+        <div class="d-flex align-items-center gap-2">
+          <i
+            class="bi bi-robot text-white bg-primary p-2 rounded-circle shadow-sm fs-4"
+          ></i>
+
+          <span class="fw-semibold">HabiTech Assistant</span>
+        </div>
+        <button
+          class="btn-close btn-sm"
+          id="close-chat"
+          aria-label="Close Chat"
+        ></button>
+      </div>
+
+      <div class="chat-body" id="chat-body"></div>
+
+      <div class="chat-footer">
+        <input type="text" id="chat-input" placeholder="Type your message..." />
+        <button id="send-btn" aria-label="Send">
+          <i class="bi bi-send-fill"></i>
+        </button>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="privacyModal"
+      tabindex="-1"
+      aria-labelledby="privacyModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-scrollable modal-xl">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="privacyModalLabel">
+              HabiTech Privacy Statement
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p class="text-muted">
+              <strong>Last Updated:</strong> November 2, 2025
+            </p>
+            <p>
+              HabiTech Solutions Inc. ("we," "us," or "our") is committed to
+              protecting your privacy. This Privacy Statement explains how we
+              collect, use, disclose, and safeguard your information when you
+              visit our website.
+            </p>
+
+            <h3 class="mt-4">1. Information We Collect</h3>
+            <p>We may collect information about you in a few ways:</p>
+            <ul>
+              <li>
+                <strong>Personal Information:</strong> This is information you
+                voluntarily provide to us. Based on our website's code, this is
+                primarily collected through the
+                <strong>Customer Service Chatbot</strong>. This information may
+                include your name, email address, and any message you type into
+                the chat input field.
+              </li>
+              <li>
+                <strong>Non-Personal Information:</strong> Like most websites,
+                we may automatically collect non-personal information, such as
+                your browser type, operating system, and pages visited. This
+                helps us improve our website and user experience.
+              </li>
+            </ul>
+
+            <h3 class="mt-4">2. How We Use Your Information</h3>
+            <p>We use the information we collect for the following purposes:</p>
+            <ul>
+              <li>
+                To respond to your inquiries and provide customer support via
+                the chatbot.
+              </li>
+              <li>
+                To understand how our website is used and to improve its
+                functionality and content.
+              </li>
+              <li>To maintain the security and integrity of our website.</li>
+            </ul>
+
+            <h3 class="mt-4">3. Data Security</h3>
+            <p>
+              As an IT company specializing in <strong>IT Security</strong>, we
+              take the security of your data seriously. We use reasonable
+              administrative, technical, and physical safeguards to protect your
+              personal information from unauthorized access, use, or disclosure.
+            </p>
+
+            <h3 class="mt-4">4. Cookies</h3>
+            <p>
+              Our website may use cookies to enhance your experience. Cookies
+              are small files stored on your computer. We also use third-party
+              libraries (like Google Fonts, Bootstrap, and AOS) which may use
+              their own cookies. You can choose to disable cookies through your
+              browser settings.
+            </p>
+
+            <h3 class="mt-4">5. Third-Party Links</h3>
+            <p>
+              Our website may contain links to third-party websites (such as the
+              CDNs for Bootstrap, AOS, and Google Fonts, or image sources like
+              Unsplash). We are not responsible for the privacy practices of
+              these other sites.
+            </p>
+
+            <h3 class="mt-4">6. Contact Us</h3>
+            <p>
+              If you have any questions or concerns about this Privacy
+              Statement, please contact us at:
+            </p>
+            <ul>
+              <li><strong>Email:</strong> habitech1119@gmail.com</li>
+              <li><strong>Phone:</strong> (09) 6908 75833</li>
+              <li>
+                <strong>Address:</strong> 46 HabiTech St., Makati City,
+                Philippines
+              </li>
+            </ul>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="termsModal"
+      tabindex="-1"
+      aria-labelledby="termsModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-scrollable modal-xl">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="termsModalLabel">
+              HabiTech Terms of Use
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p class="text-muted">
+              <strong>Last Updated:</strong> November 2, 2025
+            </p>
+            <p>
+              Please read these Terms of Use ("Terms") carefully before using
+              the HabiTech Solutions Inc. website. By accessing or using this
+              website, you agree to be bound by these Terms.
+            </p>
+
+            <h3 class="mt-4">1. Acceptance of Terms</h3>
+            <p>
+              By using this website, you acknowledge that you have read,
+              understood, and agree to these Terms. If you do not agree, please
+              do not use this site.
+            </p>
+
+            <h3 class="mt-4">2. Use of the Website</h3>
+            <p>
+              This website is provided for informational purposes to introduce
+              you to HabiTech Solutions Inc. and our services, which include
+              <strong>System Integration</strong>,
+              <strong>Cloud Solutions</strong>, and
+              <strong>IT Security</strong>.
+            </p>
+            <p>You agree not to:</p>
+            <ul>
+              <li>Use the website for any illegal purpose.</li>
+              <li>
+                Attempt to gain unauthorized access to any part of the website
+                or its systems.
+              </li>
+              <li>Interfere with the proper working of the website.</li>
+            </ul>
+
+            <h3 class="mt-4">3. Intellectual Property</h3>
+            <p>
+              All content on this website, including text, graphics, the
+              "HabiTech" name, and logos, is the property of HabiTech Solutions
+              Inc. and is protected by copyright and other intellectual property
+              laws. The name "HabiTech" is inspired by the Filipino word "Habi"
+              (to weave) and is central to our brand identity.
+            </D>
+
+            <h3 class="mt-4">4. Disclaimers</h3>
+            <p>
+              The information on this website is provided "as is" without any
+              warranties, express or implied. While we strive to provide
+              accurate information, we do not guarantee its completeness or
+              accuracy.
+            </p>
+
+            <h3 class="mt-4">5. Limitation of Liability</h3>
+            <p>
+              HabiTech Solutions Inc. will not be liable for any damages arising
+              from the use or inability to use this website or its content.
+            </p>
+
+            <h3 class="mt-4">6. Governing Law</h3>
+            <p>
+              These Terms are governed by and construed in accordance with the
+              laws of the <strong>Republic of the Philippines</strong>, as our
+              company is based in Makati City.
+            </p>
+
+            <h3 class="mt-4">7. Changes to Terms</h3>
+            <p>
+              We reserve the right to modify these Terms at any time. We will
+              post the updated Terms on this page. Your continued use of the
+              website after changes are posted constitutes your acceptance of
+              the new Terms.
+            </p>
+
+            <h3 class="mt-4">8. Contact Information</h3>
+            <p>
+              For any questions regarding these Terms, please contact us at
+              <code>habitech1119@gmail.com</code>.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      AOS.init({ duration: 1000, once: true });
+
+      // 🌙 Dark Mode Toggle
+      const toggleBtn = document.getElementById("theme-toggle");
+      const body = document.body;
+      const currentTheme = localStorage.getItem("theme");
+
+      if (currentTheme === "dark") {
+        body.classList.add("dark-mode");
+        toggleBtn.textContent = "🌞";
+        toggleBtn.classList.replace("btn-outline-dark", "btn-outline-light");
+      }
+
+      toggleBtn.addEventListener("click", () => {
+        body.classList.toggle("dark-mode");
+        const isDark = body.classList.contains("dark-mode");
+        toggleBtn.textContent = isDark ? "☀️" : "🌑";
+        toggleBtn.classList.toggle("btn-outline-dark", !isDark);
+        toggleBtn.classList.toggle("btn-outline-light", isDark);
+        localStorage.setItem("theme", isDark ? "dark" : "light");
+      });
+
+      // ---------------------------------------------
+      // 💬 HabiTech Chatbot (Enhanced)
+      // (This complete script is from index2.html)
+      // ---------------------------------------------
+      document.addEventListener("DOMContentLoaded", () => {
+        const chatBtn = document.getElementById("chat-toggle");
+        const chatWidget = document.getElementById("chat-widget");
+        const closeChat = document.getElementById("close-chat");
+        const chatBody = document.getElementById("chat-body");
+        const chatInput = document.getElementById("chat-input");
+        const sendBtn = document.getElementById("send-btn");
+
+        if (
+          !chatBtn ||
+          !chatWidget ||
+          !closeChat ||
+          !chatBody ||
+          !chatInput ||
+          !sendBtn
+        ) {
+          console.error("❌ Chat elements missing — check your IDs!");
+          return;
+        }
+
+        // --- Toggle Chat Widget ---
+        setTimeout(() => chatBtn.classList.add("pulse"), 4000);
+
+        chatBtn.addEventListener("click", () => {
+          chatWidget.classList.add("active");
+          document.body.classList.add("chat-open");
+          chatBtn.style.display = "none";
+          chatInput.focus();
+        });
+
+        closeChat.addEventListener("click", () => {
+          chatWidget.classList.remove("active");
+          document.body.classList.remove("chat-open");
+          chatBtn.style.display = "flex";
+        });
+
+        // --- Core Messaging Functions ---
+        const addMessage = (text, sender = "bot") => {
+          const message = document.createElement("div");
+          message.className = `chat-message ${sender} fade-in`;
+          message.innerHTML = text;
+          chatBody.appendChild(message);
+          chatBody.scrollTop = chatBody.scrollHeight;
+          return message;
+        };
+
+        const showTyping = () => {
+          const typing = document.createElement("div");
+          typing.className = "chat-message bot typing";
+          typing.textContent = "• • •";
+          typing.id = "typing-indicator";
+          chatBody.appendChild(typing);
+          chatBody.scrollTop = chatBody.scrollHeight;
+        };
+
+        const hideTyping = () => {
+          const typing = document.getElementById("typing-indicator");
+          if (typing) typing.remove();
+        };
+
+        const sendUserMessage = (text) => {
+          const messageText = text.trim();
+          if (messageText === "") return;
+
+          addMessage(messageText, "user");
+          chatInput.value = "";
+          showTyping();
+
+          setTimeout(() => sendBotResponse(messageText), 1200);
+        };
+
+        const sendBotResponse = (userMessage) => {
+          hideTyping();
+          let botText =
+            "Thanks for reaching out! How else can I help you today?";
+          const msg = userMessage.toLowerCase();
+
+          if (msg.includes("service")) {
+            botText =
+              "We offer System Integration, Cloud Solutions, and IT Security. Which service are you most interested in?";
+          } else if (msg.includes("price") || msg.includes("pricing")) {
+            botText =
+              "Pricing depends on project scope. Would you like to <strong>request a quote</strong>?";
+          } else if (msg.includes("support")) {
+            botText =
+              "Our support team is available 24/7! Would you like to report an issue or ask a technical question?";
+          } else if (msg.includes("contact")) {
+            botText =
+              "You can reach us via our <strong>Contact page</strong> or email: <a href='mailto:support@habitech.com'>support@habitech.com</a>";
+          } else if (msg.includes("hi") || msg.includes("hello")) {
+            botText = "Hello there! 👋 How can I assist you today?";
+          }
+
+          const botMessage = addMessage(botText, "bot");
+
+          // --- Add quick replies depending on context ---
+          addQuickReplies([
+            "Our Services",
+            "Ask about Pricing",
+            "Customer Support",
+            "Contact Information",
+          ]);
+        };
+
+        // --- Quick Replies ---
+        const addQuickReplies = (options) => {
+          const container = document.createElement("div");
+          container.className = "quick-reply-container fade-in";
+
+          options.forEach((text) => {
+            const btn = document.createElement("button");
+            btn.className = "quick-reply";
+            btn.textContent = text;
+            btn.addEventListener("click", () => {
+              container.remove(); // remove buttons after click
+              sendUserMessage(text);
+            });
+            container.appendChild(btn);
+          });
+
+          chatBody.appendChild(container);
+          chatBody.scrollTop = chatBody.scrollHeight;
+        };
+
+        // --- Initial Welcome Message ---
+        setTimeout(() => {
+          const welcome = addMessage(
+            "👋 Hi there! Welcome to <strong>HabiTech</strong>. How can I help you today?",
+            "bot"
+          );
+          addQuickReplies([
+            "Our Services",
+            "Ask about Pricing",
+            "Customer Support",
+            "Contact Information",
+          ]);
+        }, 500);
+
+        // --- Input Events ---
+        sendBtn.addEventListener("click", () =>
+          sendUserMessage(chatInput.value)
+        );
+        chatInput.addEventListener("keypress", (e) => {
+          if (e.key === "Enter") sendUserMessage(chatInput.value);
+        });
+      });
+    </script>
+  </body>
+</html>

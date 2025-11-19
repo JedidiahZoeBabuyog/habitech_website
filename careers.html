@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Careers - HabiTech Solutions Inc.</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+  /* Fix for Events page header spacing */
+  .page-header.hero {
+    min-height: auto !important;
+    padding: 40px 0 !important;
+    text-align: center; /* ✅ Centers all text inside */
+  }
+
+  .page-header.hero h1 {
+    margin-bottom: 8px;
+  }
+
+  .page-header.hero p {
+    margin-bottom: 0;
+    text-align: center; /* ✅ Ensures the paragraph text is centered */
+  }
+</style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">HabiTech</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="index.html#clients">Clients</a></li>
+            <li class="nav-item"><a class="nav-link active" href="careers.html">Careers</a></li>
+            <li class="nav-item"><a class="nav-link" href="awards.html">Awards</a></li>
+            <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+            <li class="nav-item">
+             <!-- <a class="nav-link" href="contact.html">Contact</a> -->
+            </li>
+            <li class="nav-item">
+              <button id="theme-toggle" class="btn btn-outline-dark ms-lg-3">
+                🌙
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+  <section class="page-header hero">
+    <div class="container text-center" data-aos="fade-up">
+      <h1 class="section-title">Join Our Team</h1>
+    </div>
+  </section>
+
+  <section id="why-habitech" class="py-5">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Why HabiTech?</h2>
+        <div class="row g-4">
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-box text-center">
+                    <div class="service-icon">💡</div>
+                    <h5>Culture of Innovation</h5>
+                    <p>Work on challenging projects using the latest technology stacks and methodologies.</p>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-box text-center">
+                    <div class="service-icon">💰</div>
+                    <h5>Competitive Benefits</h5>
+                    <p>Enjoy comprehensive health coverage, flexible work arrangements, and performance bonuses.</p>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-box text-center">
+                    <div class="service-icon">🌱</div>
+                    <h5>Growth Opportunities</h5>
+                    <p>Access continuous learning programs, mentorship, and clear paths for career advancement.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+  </section>
+
+  <section id="job-openings" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Current Openings</h2>
+      <div class="row g-4">
+
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-box career-card">
+            <div class="career-card-body">
+              <h5>Senior Cloud Architect</h5>
+              <p class="job-location">Makati City, PH | Full-Time</p>
+              <p class="mb-0">Design and manage scalable, multi-cloud environments (AWS/Azure) for our enterprise clients.</p>
+            </div>
+            <div class="career-card-footer">
+              <a href="#" class="btn btn-primary w-100">View Details & Apply</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-box career-card">
+            <div class="career-card-body">
+              <h5>Cybersecurity Analyst</h5>
+              <p class="job-location">Makati City, PH | Full-Time</p>
+              <p class="mb-0">Monitor, detect, and respond to security threats, ensuring data integrity for all systems.</p>
+            </div>
+            <div class="career-card-footer">
+              <a href="#" class="btn btn-primary w-100">View Details & Apply</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-box career-card">
+            <div class="career-card-body">
+              <h5>Frontend Developer (React)</h5>
+              <p class="job-location">Remote | Full-Time</p>
+              <p class="mb-0">Build responsive and high-performance user interfaces for our latest web applications.</p>
+            </div>
+            <div class="career-card-footer">
+              <a href="#" class="btn btn-primary w-100">View Details & Apply</a>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3">
+          <h5>Company</h5>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="careers.html">Careers</a>
+          <a href="awards.html">Awards</a>
+          <a href="events.html">Events</a>
+        </div>
+        <div class="col-md-3">
+            <h5>Services</h5>
+            <a href="services.html">Company Portfolio</a>
+          </div>
+        <div class="col-md-3">
+          <h5>Support</h5>
+          <a href="#" data-bs-toggle="modal" data-bs-target="#privacyModal">Privacy Statement</a>
+          <a href="#" data-bs-toggle="modal" data-bs-target="#termsModal">Terms of Use</a>
+          <a href="#">Sitemap</a>
+          <a href="#">Customer Service</a>
+        </div>
+        <div class="col-md-3">
+          <h5>Contact</h5>
+          <p>123 HabiTech St., Makati City, Philippines</p>
+          <p>Email: habitech1119@gmail.com/p>
+          <p>Phone: (09) 6908 75833</p>
+        </div>
+      </div>
+      <div class="footer-bottom mt-3">
+        © 2025 HabiTech Solutions Inc. | Weaving Dreams into Reality
+      </div>
+    </div>
+  </footer>
+
+  <button class="chat-btn" id="chat-toggle" aria-label="Open Chat">
+    <i class="bi bi-chat-dots-fill"></i>
+  </button>
+  
+  <div class="chat-widget" id="chat-widget" aria-hidden="true">
+    <div class="chat-header">
+      <div class="d-flex align-items-center gap-2">
+        <i
+          class="bi bi-robot text-white bg-primary p-2 rounded-circle shadow-sm fs-4"
+        ></i>
+        <span class="fw-semibold">HabiTech Assistant</span>
+      </div>
+      <button
+        class="btn-close btn-sm"
+        id="close-chat"
+        aria-label="Close Chat"
+      ></button>
+    </div>
+    <div class="chat-body" id="chat-body"></div>
+    <div class="chat-footer">
+      <input type="text" id="chat-input" placeholder="Type your message..." />
+      <button id="send-btn" aria-label="Send">
+        <i class="bi bi-send-fill"></i>
+      </button>
+    </div>
+  </div>
+  
+  <div
+    class="modal fade"
+    id="privacyModal"
+    tabindex="-1"
+    aria-labelledby="privacyModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-dialog-scrollable modal-xl">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="privacyModalLabel">
+            HabiTech Privacy Statement
+          </h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div class="modal-body">
+          <p class="text-muted">
+            <strong>Last Updated:</strong> November 2, 2025
+          </p>
+          <p>
+            HabiTech Solutions Inc. ("we," "us," or "our") is committed to
+            protecting your privacy. This Privacy Statement explains how we
+            collect, use, disclose, and safeguard your information when you
+            visit our website.
+          </p>
+          <h3 class="mt-4">1. Information We Collect</h3>
+          <p>We may collect information about you in a few ways:</p>
+          <ul>
+            <li>
+              <strong>Personal Information:</strong> This is information you
+              voluntarily provide to us. Based on our website's code, this is
+              primarily collected through the
+              <strong>Customer Service Chatbot</strong>. This information may
+              include your name, email address, and any message you type into
+              the chat input field.
+            </li>
+            <li>
+              <strong>Non-Personal Information:</strong> Like most websites,
+              we may automatically collect non-personal information, such as
+              your browser type, operating system, and pages visited. This
+              helps us improve our website and user experience.
+            </li>
+          </ul>
+          <h3 class="mt-4">2. How We Use Your Information</h3>
+          <p>We use the information we collect for the following purposes:</p>
+          <ul>
+            <li>
+              To respond to your inquiries and provide customer support via
+              the chatbot.
+            </li>
+            <li>
+              To understand how our website is used and to improve its
+              functionality and content.
+            </li>
+            <li>To maintain the security and integrity of our website.</li>
+          </ul>
+          <h3 class="mt-4">3. Data Security</h3>
+          <p>
+            As an IT company specializing in <strong>IT Security</strong>, we
+            take the security of your data seriously. We use reasonable
+            administrative, technical, and physical safeguards to protect your
+            personal information from unauthorized access, use, or disclosure.
+          </p>
+          <h3 class="mt-4">4. Cookies</h3>
+          <p>
+            Our website may use cookies to enhance your experience. Cookies
+            are small files stored on your computer. We also use third-party
+            libraries (like Google Fonts, Bootstrap, and AOS) which may use
+            their own cookies. You can choose to disable cookies through your
+            browser settings.
+          </p>
+          <h3 class="mt-4">5. Third-Party Links</h3>
+          <p>
+            Our website may contain links to third-party websites (such as the
+            CDNs for Bootstrap, AOS, and Google Fonts, or image sources like
+            Unsplash). We are not responsible for the privacy practices of
+            these other sites.
+          </p>
+          <h3 class="mt-4">6. Contact Us</h3>
+          <p>
+            If you have any questions or concerns about this Privacy
+            Statement, please contact us at:
+          </p>
+          <ul>
+            <li><strong>Email:</strong> habitech1119@gmail.com/li>
+            <li><strong>Phone:</strong> (09) 6908 75833</li>
+            <li>
+              <strong>Address:</strong> 46 HabiTech St., Makati City,
+              Philippines
+            </li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div
+    class="modal fade"
+    id="termsModal"
+    tabindex="-1"
+    aria-labelledby="termsModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-dialog-scrollable modal-xl">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="termsModalLabel">
+            HabiTech Terms of Use
+          </h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div class="modal-body">
+          <p class="text-muted">
+            <strong>Last Updated:</strong> November 2, 2025
+          </p>
+          <p>
+            Please read these Terms of Use ("Terms") carefully before using
+            the HabiTech Solutions Inc. website. By accessing or using this
+            website, you agree to be bound by these Terms.
+          </p>
+          <h3 class="mt-4">1. Acceptance of Terms</h3>
+          <p>
+            By using this website, you acknowledge that you have read,
+            understood, and agree to these Terms. If you do not agree, please
+            do not use this site.
+          </p>
+          <h3 class="mt-4">2. Use of the Website</h3>
+          <p>
+            This website is provided for informational purposes to introduce
+            you to HabiTech Solutions Inc. and our services, which include
+            <strong>System Integration</strong>,
+            <strong>Cloud Solutions</strong>, and
+            <strong>IT Security</strong>.
+          </p>
+          <p>You agree not to:</p>
+          <ul>
+            <li>Use the website for any illegal purpose.</li>
+            <li>
+              Attempt to gain unauthorized access to any part of the website
+              or its systems.
+            </li>
+            <li>Interfere with the proper working of the website.</li>
+          </ul>
+          <h3 class="mt-4">3. Intellectual Property</h3>
+          <p>
+            All content on this website, including text, graphics, the
+            "HabiTech" name, and logos, is the property of HabiTech Solutions
+            Inc. and is protected by copyright and other intellectual property
+            laws. The name "HabiTech" is inspired by the Filipino word "Habi"
+            (to weave) and is central to our brand identity.
+          </p>
+          <h3 class="mt-4">4. Disclaimers</h3>
+          <p>
+            The information on this website is provided "as is" without any
+            warranties, express or implied. While we strive to provide
+            accurate information, we do not guarantee its completeness or
+            accuracy.
+          </p>
+          <h3 class="mt-4">5. Limitation of Liability</h3>
+          <p>
+            HabiTech Solutions Inc. will not be liable for any damages arising
+            from the use or inability to use this website or its content.
+          </p>
+          <h3 class="mt-4">6. Governing Law</h3>
+          <p>
+            These Terms are governed by and construed in accordance with the
+            laws of the <strong>Republic of the Philippines</strong>, as our
+            company is based in Makati City.
+          </p>
+          <h3 class="mt-4">7. Changes to Terms</h3>
+          <p>
+            We reserve the right to modify these Terms at any time. We will
+            post the updated Terms on this page. Your continued use of the
+            website after changes are posted constitutes your acceptance of
+            the new Terms.
+          </p>
+          <h3 class="mt-4">8. Contact Information</h3>
+          <p>
+            For any questions regarding these Terms, please contact us at
+            <code>habitech1119@gmail.com</code>.
+          </p>
+        </div>
+        <div class="modal-footer">
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    AOS.init({ duration: 1000, once: true });
+
+    // 🌙 Dark Mode Toggle
+    const toggleBtn = document.getElementById("theme-toggle");
+    const body = document.body;
+    const currentTheme = localStorage.getItem("theme");
+
+    if (currentTheme === "dark") {
+      body.classList.add("dark-mode");
+      toggleBtn.textContent = "🌞";
+      toggleBtn.classList.replace("btn-outline-dark", "btn-outline-light");
+    }
+
+    toggleBtn.addEventListener("click", () => {
+      body.classList.toggle("dark-mode");
+      const isDark = body.classList.contains("dark-mode");
+      toggleBtn.textContent = isDark ? "☀️" : "🌑";
+      toggleBtn.classList.toggle("btn-outline-dark", !isDark);
+      toggleBtn.classList.toggle("btn-outline-light", isDark);
+      localStorage.setItem("theme", isDark ? "dark" : "light");
+    });
+
+    // ---------------------------------------------
+    // 💬 HabiTech Chatbot (Enhanced)
+    // ---------------------------------------------
+    document.addEventListener("DOMContentLoaded", () => {
+      const chatBtn = document.getElementById("chat-toggle");
+      const chatWidget = document.getElementById("chat-widget");
+      const closeChat = document.getElementById("close-chat");
+      const chatBody = document.getElementById("chat-body");
+      const chatInput = document.getElementById("chat-input");
+      const sendBtn = document.getElementById("send-btn");
+
+      if (
+        !chatBtn ||
+        !chatWidget ||
+        !closeChat ||
+        !chatBody ||
+        !chatInput ||
+        !sendBtn
+      ) {
+        console.error("❌ Chat elements missing — check your IDs!");
+        return;
+      }
+
+      // --- Toggle Chat Widget ---
+      setTimeout(() => chatBtn.classList.add("pulse"), 4000);
+
+      chatBtn.addEventListener("click", () => {
+        chatWidget.classList.add("active");
+        document.body.classList.add("chat-open");
+        chatBtn.style.display = "none";
+        chatInput.focus();
+      });
+
+      closeChat.addEventListener("click", () => {
+        chatWidget.classList.remove("active");
+        document.body.classList.remove("chat-open");
+        chatBtn.style.display = "flex";
+      });
+
+      // --- Core Messaging Functions ---
+      const addMessage = (text, sender = "bot") => {
+        const message = document.createElement("div");
+        message.className = `chat-message ${sender} fade-in`;
+        message.innerHTML = text;
+        chatBody.appendChild(message);
+        chatBody.scrollTop = chatBody.scrollHeight;
+        return message;
+      };
+
+      const showTyping = () => {
+        const typing = document.createElement("div");
+        typing.className = "chat-message bot typing";
+        typing.textContent = "• • •";
+        typing.id = "typing-indicator";
+        chatBody.appendChild(typing);
+        chatBody.scrollTop = chatBody.scrollHeight;
+      };
+
+      const hideTyping = () => {
+        const typing = document.getElementById("typing-indicator");
+        if (typing) typing.remove();
+      };
+
+      const sendUserMessage = (text) => {
+        const messageText = text.trim();
+        if (messageText === "") return;
+
+        addMessage(messageText, "user");
+        chatInput.value = "";
+        showTyping();
+
+        setTimeout(() => sendBotResponse(messageText), 1200);
+      };
+
+      const sendBotResponse = (userMessage) => {
+        hideTyping();
+        let botText =
+          "Thanks for reaching out! How else can I help you today?";
+        const msg = userMessage.toLowerCase();
+
+        if (msg.includes("job") || msg.includes("opening") || msg.includes("career")) {
+          botText =
+            "We have several open positions, including Cloud Architect, Cybersecurity Analyst, and Frontend Developer. Which role are you interested in?";
+        } else if (msg.includes("benefit")) {
+            botText =
+              "We offer competitive benefits, including comprehensive health coverage, flexible work arrangements, and continuous learning programs.";
+        } else if (msg.includes("service")) {
+          botText =
+            "We offer System Integration, Cloud Solutions, and IT Security. Which service are you most interested in?";
+        } else if (msg.includes("contact")) {
+          botText =
+            "You can reach our HR team via our <strong>Contact page</strong> or email: <a href='mailto:careers@habitech.com'>careers@habitech.com</a>";
+        } else if (msg.includes("hi") || msg.includes("hello")) {
+          botText = "Hello there! 👋 Looking for a new career? How can I help?";
+        }
+
+        const botMessage = addMessage(botText, "bot");
+
+        // --- Add quick replies depending on context ---
+        addQuickReplies([
+          "Job Openings",
+          "Our Benefits",
+          "Our Services",
+        ]);
+      };
+
+      // --- Quick Replies ---
+      const addQuickReplies = (options) => {
+        const container = document.createElement("div");
+        container.className = "quick-reply-container fade-in";
+
+        options.forEach((text) => {
+          const btn = document.createElement("button");
+          btn.className = "quick-reply";
+          btn.textContent = text;
+          btn.addEventListener("click", () => {
+            container.remove(); // remove buttons after click
+            sendUserMessage(text);
+          });
+          container.appendChild(btn);
+        });
+
+        chatBody.appendChild(container);
+        chatBody.scrollTop = chatBody.scrollHeight;
+      };
+
+      // --- Initial Welcome Message ---
+      setTimeout(() => {
+        const welcome = addMessage(
+          "👋 Hi there! Welcome to the <strong>HabiTech Careers</strong> page. How can I assist with your job search today?",
+          "bot"
+        );
+        addQuickReplies([
+          "Job Openings",
+          "Our Benefits",
+          "Our Services",
+        ]);
+      }, 500);
+
+      // --- Input Events ---
+      sendBtn.addEventListener("click", () =>
+        sendUserMessage(chatInput.value)
+      );
+      chatInput.addEventListener("keypress", (e) => {
+        if (e.key === "Enter") sendUserMessage(chatInput.value);
+      });
+    });
+  </script>
+</body>
+</html>
